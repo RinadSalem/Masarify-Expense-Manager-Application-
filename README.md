@@ -21,7 +21,7 @@
 
 | Add Expense | Budget Overview | Analytics |
 |:-----------:|:---------------:|:---------:|
-| <img src="screens/add_expenses .png" width="220"> | <img src="screens/budget.png" width="220"> | <img src="screens/budget2.png" width="220"> |
+| <img src="screens/add_expenses.png" width="220"> | <img src="screens/budget.png" width="220"> | <img src="screens/budget2.png" width="220"> |
 
 ---
 
